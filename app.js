@@ -201,7 +201,6 @@ function homePage() {
           <p>Consumer Electronics, Semiconductor Technology &amp; Digital Solutions.</p><span class="partner-link">Official website <span aria-hidden="true">↗</span></span>
         </a>
       </div>
-      <p class="ecosystem-disclaimer">These organizations are featured as independent examples of the global technology ecosystem. KANGLEI PVT. LTD. does not claim any partnership, sponsorship, endorsement or affiliation with them.</p>
       <div class="ecosystem-outro reveal"><div><span class="eyebrow">Our approach to collaboration</span><p>We aim to explore opportunities for technological collaboration, strategic relationships and partnerships that support innovation and sustainable growth. Our long-term ambition is to connect with global technology ecosystems and contribute to next-generation digital solutions.</p></div><div><span class="eyebrow">Building a connected future</span><p>We believe the future of technology will be shaped by innovation, collaboration and shared opportunities.</p><strong>KANGLEI PVT. LTD.</strong><span class="muted">${company.tagline}</span></div></div>
     </div></section>
     <section class="section"><div class="container">
@@ -451,8 +450,8 @@ function legalPage(kind) {
     ["13. Governing Law and Jurisdiction", "These terms are governed by the laws of India. Subject to applicable law, courts in India having competent jurisdiction will have jurisdiction over disputes relating to these terms or the website."],
     ["14. Contact Information", `Contact KANGLEI PVT. LTD. at ${company.email} or ${company.phone}. The company location provided for this website is ${company.address}.`]
   ];
-  return `${pageHero("Website terms", "Clear expectations. Built on trust.", "Terms for using this website. These draft terms should be reviewed by an Indian legal professional before publication.")}
-    <section class="section"><div class="container legal-copy"><div class="notice"><strong>Legal review required.</strong><br><br>This is general website copy, not legal advice. Have an Indian legal professional review it for the final company details, services, deployment and applicable law.</div>${sections.map(([title, copy]) => `<section><h2>${title}</h2><p>${copy}</p></section>`).join("")}<p><strong>Last reviewed: 11 December 2026</strong></p></div></section>`;
+  return `${pageHero("Website terms", "Clear expectations. Built on trust.", "Terms for using this website.")}
+    <section class="section"><div class="container legal-copy">${sections.map(([title, copy]) => `<section><h2>${title}</h2><p>${copy}</p></section>`).join("")}<p><strong>Last reviewed: 11 December 2026</strong></p></div></section>`;
 }
 
 function contactPage() {
