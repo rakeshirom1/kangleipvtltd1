@@ -98,7 +98,7 @@ function renderHeader(active) {
     <header class="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="index.html" aria-label="${company.name} home"${isCurrent("home") ? ' aria-current="page"' : ""}>
-          <img class="brand-logo" src="assets/kanglei-logo.png" alt=""><span>${company.name}</span>
+          <img class="brand-logo" src="kanglei-logo.png" alt=""><span>${company.name}</span>
         </a>
         <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
           <a class="top-link" href="index.html"${isCurrent("home") ? ' aria-current="page"' : ""}>Home</a>
@@ -132,7 +132,7 @@ function renderFooter() {
       <div class="container">
         <div class="footer-top">
           <div class="footer-brand">
-            <a class="brand" href="index.html"><img class="brand-logo" src="assets/kanglei-logo.png" alt=""><span>${company.name}</span></a>
+            <a class="brand" href="index.html"><img class="brand-logo" src="kanglei-logo.png" alt=""><span>${company.name}</span></a>
             <p>${company.tagline}<br>Innovation Without Boundaries. Technology Without Limits.</p>
             <div class="footer-contact"><a href="mailto:${company.email}">${company.email}</a><a href="tel:+919863765467">${company.phone}</a><span>${company.address}</span></div>
           </div>
@@ -189,15 +189,15 @@ function homePage() {
       <h3 class="ecosystem-label reveal">Technology leaders</h3>
       <div class="partner-grid">
         <a class="partner-card reveal" href="https://about.meta.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Meta's official website">
-          <div class="partner-brand"><span class="partner-mark"><img src="assets/meta.svg" width="48" height="48" alt="Meta logo"></span><span class="partner-name">Meta</span></div>
+          <div class="partner-brand"><span class="partner-mark"><img src="meta.svg" width="48" height="48" alt=""></span><span class="partner-name">Meta</span></div>
           <p>Artificial Intelligence, Social Technology &amp; Digital Connectivity.</p><span class="partner-link">Official website <span aria-hidden="true">↗</span></span>
         </a>
         <a class="partner-card reveal" href="https://about.google/" target="_blank" rel="noopener noreferrer" aria-label="Visit Google's official website">
-          <div class="partner-brand"><span class="partner-mark partner-mark-google"><img src="assets/google-wordmark.png" width="272" height="92" alt="Google logo"></span></div>
+          <div class="partner-brand"><span class="partner-mark"><img src="google.svg" width="48" height="48" alt=""></span><img class="partner-wordmark" src="google-wordmark.png" width="136" height="46" alt=""></div>
           <p>Artificial Intelligence, Cloud Computing &amp; Digital Innovation.</p><span class="partner-link">Official website <span aria-hidden="true">↗</span></span>
         </a>
         <a class="partner-card reveal" href="https://www.samsung.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Samsung's official website">
-          <div class="partner-brand"><span class="partner-mark"><img src="assets/samsung.svg" width="48" height="48" alt="Samsung logo"></span><span class="partner-name">Samsung</span></div>
+          <div class="partner-brand"><span class="partner-mark"><img src="samsung.svg" width="48" height="48" alt=""></span><span class="partner-name">Samsung</span></div>
           <p>Consumer Electronics, Semiconductor Technology &amp; Digital Solutions.</p><span class="partner-link">Official website <span aria-hidden="true">↗</span></span>
         </a>
       </div>
@@ -211,7 +211,7 @@ function homePage() {
     </div></section>
     <section class="section section-tight"><div class="container">
       <div class="founder-layout" id="founder">
-        <img class="founder-portrait reveal" src="assets/founder-irom-rakesh-singh.png" alt="Irom Rakesh Singh, Founder and Visionary Leader of KANGLEI PVT. LTD." width="768" height="1024" loading="lazy" decoding="async">
+        <img class="founder-portrait reveal" src="founder-irom-rakesh-singh.png" alt="Irom Rakesh Singh holding his Guinness World Records certificate" width="768" height="1024" loading="lazy" decoding="async">
         <div class="founder-copy reveal"><span class="eyebrow">Founder &amp; leadership</span><h2>${company.founder}</h2><p class="role">Founder &amp; Visionary Leader</p><p>The vision behind KANGLEI PVT. LTD. is driven by a passion for technology, innovation and building a digitally empowered future. Through four years of learning, experimentation and development, the journey continues to explore ambitious ideas and meaningful technological initiatives.</p><p class="philosophy">“Great innovations begin with an idea, but meaningful change happens when that idea is transformed into reality.”</p><a class="line-link" href="about.html#founder">Read the founder story <span aria-hidden="true">→</span></a></div>
       </div>
     </div></section>
@@ -233,7 +233,7 @@ function aboutPage() {
     <section class="section"><div class="container">${sectionHeading("What guides us", "Our values in practice.")}<div class="value-grid">${principles.map(([title, copy]) => `<article class="info-card reveal"><span class="card-icon" aria-hidden="true">✦</span><h3>${title}</h3><p>${copy}</p></article>`).join("")}</div></div></section>
     <section class="section section-tight" id="founder"><div class="container">
       <div class="founder-layout">
-        <img class="founder-portrait reveal" src="assets/founder-irom-rakesh-singh.png" alt="Irom Rakesh Singh, Founder and Visionary Leader of KANGLEI PVT. LTD." width="768" height="1024" loading="lazy" decoding="async">
+        <img class="founder-portrait reveal" src="founder-irom-rakesh-singh.png" alt="Irom Rakesh Singh holding his Guinness World Records certificate" width="768" height="1024" loading="lazy" decoding="async">
         <div class="founder-copy reveal"><span class="eyebrow">Founder &amp; leadership</span><h2>${company.founder}</h2><p class="role">Founder &amp; Visionary Leader — KANGLEI PVT. LTD.</p>
           <h3>The vision behind Kanglei</h3><p>Irom Rakesh Singh is the founder and visionary leader behind KANGLEI PVT. LTD., driven by a passion for technology, innovation and building a digitally empowered future. With a forward-thinking mindset and a strong interest in artificial intelligence and digital development, he has pursued the vision of transforming ambitious ideas into meaningful technological initiatives.</p>
           <h3>Leadership &amp; innovation</h3><p>His ambitions include advancing artificial intelligence and language technologies, developing innovative digital platforms, creating meaningful opportunities, promoting inclusive digital experiences and building with a long-term vision.</p>
@@ -513,7 +513,7 @@ function initializeUniverse(page) {
     return;
   }
 
-  const loadScene = () => import("./assets/three.module.js").then(THREE => {
+  const loadScene = () => import("./three.module.js").then(THREE => {
     let renderer;
     try {
       renderer = new THREE.WebGLRenderer({
@@ -1006,7 +1006,7 @@ function initializeParticleField() {
   const beginLoading = () => {
     if (loading || disposed) return;
     loading = true;
-    import("./assets/three.module.js").then(initializeRenderer).catch(error => {
+    import("./three.module.js").then(initializeRenderer).catch(error => {
       console.error("Could not load the Kanglei AI particle field.", error);
     });
   };
