@@ -98,7 +98,7 @@ function renderHeader(active) {
     <header class="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="index.html" aria-label="${company.name} home"${isCurrent("home") ? ' aria-current="page"' : ""}>
-          <img class="brand-logo" src="assets/kanglei-logo.png" alt=""><span>${company.name}</span>
+          <img class="brand-logo" src="kanglei-logo.png" alt=""><span>${company.name}</span>
         </a>
         <nav class="nav-links" id="primary-navigation" aria-label="Main navigation">
           <a class="top-link" href="index.html"${isCurrent("home") ? ' aria-current="page"' : ""}>Home</a>
@@ -132,7 +132,7 @@ function renderFooter() {
       <div class="container">
         <div class="footer-top">
           <div class="footer-brand">
-            <a class="brand" href="index.html"><img class="brand-logo" src="assets/kanglei-logo.png" alt=""><span>${company.name}</span></a>
+            <a class="brand" href="index.html"><img class="brand-logo" src="kanglei-logo.png" alt=""><span>${company.name}</span></a>
             <p>${company.tagline}<br>Innovation Without Boundaries. Technology Without Limits.</p>
             <div class="footer-contact"><a href="mailto:${company.email}">${company.email}</a><a href="tel:+919863765467">${company.phone}</a><span>${company.address}</span></div>
           </div>
@@ -189,19 +189,18 @@ function homePage() {
       <h3 class="ecosystem-label reveal">Technology leaders</h3>
       <div class="partner-grid">
         <a class="partner-card reveal" href="https://about.meta.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Meta's official website">
-          <div class="partner-brand"><span class="partner-mark"><img src="assets/meta.svg" width="48" height="48" alt="Meta logo"></span><span class="partner-name">Meta</span></div>
+          <div class="partner-brand"><span class="partner-mark"><img src="meta.svg" width="48" height="48" alt=""></span><span class="partner-name">Meta</span></div>
           <p>Artificial Intelligence, Social Technology &amp; Digital Connectivity.</p><span class="partner-link">Official website <span aria-hidden="true">↗</span></span>
         </a>
         <a class="partner-card reveal" href="https://about.google/" target="_blank" rel="noopener noreferrer" aria-label="Visit Google's official website">
-          <div class="partner-brand"><span class="partner-mark partner-mark-google"><img src="assets/google-wordmark.png" width="272" height="92" alt="Google logo"></span></div>
+          <div class="partner-brand"><span class="partner-mark"><img src="google.svg" width="48" height="48" alt=""></span><img class="partner-wordmark" src="google-wordmark.png" width="136" height="46" alt=""></div>
           <p>Artificial Intelligence, Cloud Computing &amp; Digital Innovation.</p><span class="partner-link">Official website <span aria-hidden="true">↗</span></span>
         </a>
         <a class="partner-card reveal" href="https://www.samsung.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit Samsung's official website">
-          <div class="partner-brand"><span class="partner-mark"><img src="assets/samsung.svg" width="48" height="48" alt="Samsung logo"></span><span class="partner-name">Samsung</span></div>
+          <div class="partner-brand"><span class="partner-mark"><img src="samsung.svg" width="48" height="48" alt=""></span><span class="partner-name">Samsung</span></div>
           <p>Consumer Electronics, Semiconductor Technology &amp; Digital Solutions.</p><span class="partner-link">Official website <span aria-hidden="true">↗</span></span>
         </a>
       </div>
-      <p class="ecosystem-disclaimer">These organizations are featured as independent examples of the global technology ecosystem. KANGLEI PVT. LTD. does not claim any partnership, sponsorship, endorsement or affiliation with them.</p>
       <div class="ecosystem-outro reveal"><div><span class="eyebrow">Our approach to collaboration</span><p>We aim to explore opportunities for technological collaboration, strategic relationships and partnerships that support innovation and sustainable growth. Our long-term ambition is to connect with global technology ecosystems and contribute to next-generation digital solutions.</p></div><div><span class="eyebrow">Building a connected future</span><p>We believe the future of technology will be shaped by innovation, collaboration and shared opportunities.</p><strong>KANGLEI PVT. LTD.</strong><span class="muted">${company.tagline}</span></div></div>
     </div></section>
     <section class="section"><div class="container">
@@ -211,7 +210,7 @@ function homePage() {
     </div></section>
     <section class="section section-tight"><div class="container">
       <div class="founder-layout" id="founder">
-        <img class="founder-portrait reveal" src="assets/founder-irom-rakesh-singh.png" alt="Irom Rakesh Singh, Founder and Visionary Leader of KANGLEI PVT. LTD." width="768" height="1024" loading="lazy" decoding="async">
+        <img class="founder-portrait reveal" src="founder-irom-rakesh-singh.png" alt="Black-and-white portrait of Irom Rakesh Singh in a suit and glasses, under dramatic lighting" width="768" height="1024" loading="lazy" decoding="async">
         <div class="founder-copy reveal"><span class="eyebrow">Founder &amp; leadership</span><h2>${company.founder}</h2><p class="role">Founder &amp; Visionary Leader</p><p>The vision behind KANGLEI PVT. LTD. is driven by a passion for technology, innovation and building a digitally empowered future. Through four years of learning, experimentation and development, the journey continues to explore ambitious ideas and meaningful technological initiatives.</p><p class="philosophy">“Great innovations begin with an idea, but meaningful change happens when that idea is transformed into reality.”</p><a class="line-link" href="about.html#founder">Read the founder story <span aria-hidden="true">→</span></a></div>
       </div>
     </div></section>
@@ -233,7 +232,7 @@ function aboutPage() {
     <section class="section"><div class="container">${sectionHeading("What guides us", "Our values in practice.")}<div class="value-grid">${principles.map(([title, copy]) => `<article class="info-card reveal"><span class="card-icon" aria-hidden="true">✦</span><h3>${title}</h3><p>${copy}</p></article>`).join("")}</div></div></section>
     <section class="section section-tight" id="founder"><div class="container">
       <div class="founder-layout">
-        <img class="founder-portrait reveal" src="assets/founder-irom-rakesh-singh.png" alt="Irom Rakesh Singh, Founder and Visionary Leader of KANGLEI PVT. LTD." width="768" height="1024" loading="lazy" decoding="async">
+        <img class="founder-portrait reveal" src="founder-irom-rakesh-singh.png" alt="Black-and-white portrait of Irom Rakesh Singh in a suit and glasses, under dramatic lighting" width="768" height="1024" loading="lazy" decoding="async">
         <div class="founder-copy reveal"><span class="eyebrow">Founder &amp; leadership</span><h2>${company.founder}</h2><p class="role">Founder &amp; Visionary Leader — KANGLEI PVT. LTD.</p>
           <h3>The vision behind Kanglei</h3><p>Irom Rakesh Singh is the founder and visionary leader behind KANGLEI PVT. LTD., driven by a passion for technology, innovation and building a digitally empowered future. With a forward-thinking mindset and a strong interest in artificial intelligence and digital development, he has pursued the vision of transforming ambitious ideas into meaningful technological initiatives.</p>
           <h3>Leadership &amp; innovation</h3><p>His ambitions include advancing artificial intelligence and language technologies, developing innovative digital platforms, creating meaningful opportunities, promoting inclusive digital experiences and building with a long-term vision.</p>
@@ -416,24 +415,24 @@ function articlePage() {
 }
 
 const privacySections = [
-  ["1. Introduction", `<p>This notice describes how this website is intended to handle personal information. It is a static informational website; at present, its contact and careers forms are demonstrations only and do not transmit or store submissions. This policy should be reviewed and completed before any live data collection begins.</p>`],
+  ["1. Introduction", `<p>This notice describes how this website is intended to handle personal information. It is a static informational website; at present, its contact and careers forms are demonstrations only and do not transmit or store submissions.</p>`],
   ["2. Information We Collect", `<p>The website does not currently have a configured form-processing service, user account, or analytics integration. Do not enter sensitive personal information into the demonstration forms. Basic technical information may be processed by the hosting provider when you request a page. Google Fonts is loaded from Google Fonts; your browser may connect to Google's servers to retrieve font files, subject to Google's applicable terms and privacy disclosures.</p>`],
   ["3. How We Use Information", `<p>No form information is collected by KANGLEI PVT. LTD. through the current front-end demonstration. Hosting logs and third-party font requests may be used by the relevant providers to deliver, secure or troubleshoot their services.</p>`],
   ["4. Cookies and Tracking Technologies", `<p>This website does not intentionally set analytics or advertising cookies. Browser storage is not used to store form submissions. Hosting infrastructure or third-party services may use technologies necessary to provide their services; their own notices apply.</p>`],
   ["5. Information Sharing", `<p>We do not sell personal information. Because no form endpoint is connected, form entries are not sent to us. Service providers that deliver hosting or fonts may process technical request data under their own terms.</p>`],
   ["6. Data Security", `<p>Security depends in part on the hosting provider and deployment configuration. Before enabling forms or other collection, the company should document access controls, encryption, incident response and appropriate safeguards. No internet transmission or storage method can be guaranteed completely secure.</p>`],
-  ["7. Data Retention", `<p>This site does not retain form submissions. Hosting providers may retain logs according to their configured retention schedules. Retention periods should be confirmed with the selected provider before launch.</p>`],
+  ["7. Data Retention", `<p>This site does not retain form submissions. Hosting providers may retain logs according to their configured retention schedules.</p>`],
   ["8. User Privacy Rights", `<p>Depending on applicable law and the circumstances, individuals may have rights concerning access to, correction or deletion of personal data, grievance redressal and consent. The Digital Personal Data Protection Act, 2023 and rules in force may apply to relevant processing in India. For privacy questions or requests, contact us at <a href="mailto:${company.email}">${company.email}</a>. A response process should be in place before personal data is collected.</p>`],
   ["9. Third-Party Websites", `<p>Links to external websites, including Kanglei AI and Google Fonts, are provided for convenience. Those websites operate independently and have their own privacy practices. Review their notices before using them.</p>`],
   ["10. Children’s Privacy", `<p>This website is not designed to knowingly collect personal information from children. Since no data submission service is active, no child-directed collection is intended. If that changes, appropriate safeguards and notices must be implemented.</p>`],
-  ["11. Changes to the Privacy Policy", `<p>This notice may be updated as the website or applicable requirements change. The latest version will be posted on this page with an updated effective date. It should be reviewed by an Indian privacy professional before launch and whenever processing changes.</p>`],
-  ["12. Contact Information", `<p>For privacy questions, contact KANGLEI PVT. LTD. at <a href="mailto:${company.email}">${company.email}</a>. The company location provided for this website is ${company.address}. This page is an informational draft and should be reviewed before launch.</p>`]
+  ["11. Changes to the Privacy Policy", `<p>This notice may be updated as the website or applicable requirements change. The latest version will be posted on this page with an updated effective date.</p>`],
+  ["12. Contact Information", `<p>For privacy questions, contact KANGLEI PVT. LTD. at <a href="mailto:${company.email}">${company.email}</a>. The company location provided for this website is ${company.address}. </p>`]
 ];
 
 function legalPage(kind) {
   if (kind === "privacy") {
-    return `${pageHero("Your information", "Privacy, with transparency.", "A plain-language overview of this site’s current data practices. Please note the important launch limitations below.")}
-      <section class="section"><div class="container legal-copy"><div class="notice"><strong>Draft for review.</strong><br><br>This static website does not currently transmit form submissions. Hosting retention settings must be confirmed before launch. This policy should be reviewed by an Indian privacy professional and updated to match the final deployment.</div>${privacySections.map(([title, copy]) => `<section><h2>${title}</h2>${copy}</section>`).join("")}<p><strong>Last reviewed: 11 December 2026</strong></p></div></section>`;
+    return `${pageHero("Your information", "Privacy, with transparency.", "A plain-language overview of this site’s current data practices.")}
+      <section class="section"><div class="container legal-copy">${privacySections.map(([title, copy]) => `<section><h2>${title}</h2>${copy}</section>`).join("")}<p><strong>Last reviewed: 11 December 2026</strong></p></div></section>`;
   }
   const sections = [
     ["1. Introduction", "These terms govern access to and use of the KANGLEI PVT. LTD. website. By using the website, you agree to comply with these terms and applicable law. If you do not agree, please discontinue use."],
@@ -451,8 +450,8 @@ function legalPage(kind) {
     ["13. Governing Law and Jurisdiction", "These terms are governed by the laws of India. Subject to applicable law, courts in India having competent jurisdiction will have jurisdiction over disputes relating to these terms or the website."],
     ["14. Contact Information", `Contact KANGLEI PVT. LTD. at ${company.email} or ${company.phone}. The company location provided for this website is ${company.address}.`]
   ];
-  return `${pageHero("Website terms", "Clear expectations. Built on trust.", "Terms for using this website. These draft terms should be reviewed by an Indian legal professional before publication.")}
-    <section class="section"><div class="container legal-copy"><div class="notice"><strong>Legal review required.</strong><br><br>This is general website copy, not legal advice. Have an Indian legal professional review it for the final company details, services, deployment and applicable law.</div>${sections.map(([title, copy]) => `<section><h2>${title}</h2><p>${copy}</p></section>`).join("")}<p><strong>Last reviewed: 11 December 2026</strong></p></div></section>`;
+  return `${pageHero("Website terms", "Clear expectations. Built on trust.", "Terms for using this website.")}
+    <section class="section"><div class="container legal-copy">${sections.map(([title, copy]) => `<section><h2>${title}</h2><p>${copy}</p></section>`).join("")}<p><strong>Last reviewed: 11 December 2026</strong></p></div></section>`;
 }
 
 function contactPage() {
@@ -513,7 +512,7 @@ function initializeUniverse(page) {
     return;
   }
 
-  const loadScene = () => import("./assets/three.module.js").then(THREE => {
+  const loadScene = () => import("./three.module.js").then(THREE => {
     let renderer;
     try {
       renderer = new THREE.WebGLRenderer({
@@ -1006,7 +1005,7 @@ function initializeParticleField() {
   const beginLoading = () => {
     if (loading || disposed) return;
     loading = true;
-    import("./assets/three.module.js").then(initializeRenderer).catch(error => {
+    import("./three.module.js").then(initializeRenderer).catch(error => {
       console.error("Could not load the Kanglei AI particle field.", error);
     });
   };
