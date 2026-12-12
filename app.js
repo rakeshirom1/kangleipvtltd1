@@ -211,7 +211,7 @@ function homePage() {
     </div></section>
     <section class="section section-tight"><div class="container">
       <div class="founder-layout" id="founder">
-        <img class="founder-portrait reveal" src="founder-irom-rakesh-singh.png" alt="Irom Rakesh Singh holding his Guinness World Records certificate" width="768" height="1024" loading="lazy" decoding="async">
+        <img class="founder-portrait reveal" src="founder-irom-rakesh-singh.png" alt="Black-and-white portrait of Irom Rakesh Singh in a suit and glasses, under dramatic lighting" width="768" height="1024" loading="lazy" decoding="async">
         <div class="founder-copy reveal"><span class="eyebrow">Founder &amp; leadership</span><h2>${company.founder}</h2><p class="role">Founder &amp; Visionary Leader</p><p>The vision behind KANGLEI PVT. LTD. is driven by a passion for technology, innovation and building a digitally empowered future. Through four years of learning, experimentation and development, the journey continues to explore ambitious ideas and meaningful technological initiatives.</p><p class="philosophy">“Great innovations begin with an idea, but meaningful change happens when that idea is transformed into reality.”</p><a class="line-link" href="about.html#founder">Read the founder story <span aria-hidden="true">→</span></a></div>
       </div>
     </div></section>
@@ -233,7 +233,7 @@ function aboutPage() {
     <section class="section"><div class="container">${sectionHeading("What guides us", "Our values in practice.")}<div class="value-grid">${principles.map(([title, copy]) => `<article class="info-card reveal"><span class="card-icon" aria-hidden="true">✦</span><h3>${title}</h3><p>${copy}</p></article>`).join("")}</div></div></section>
     <section class="section section-tight" id="founder"><div class="container">
       <div class="founder-layout">
-        <img class="founder-portrait reveal" src="founder-irom-rakesh-singh.png" alt="Irom Rakesh Singh holding his Guinness World Records certificate" width="768" height="1024" loading="lazy" decoding="async">
+        <img class="founder-portrait reveal" src="founder-irom-rakesh-singh.png" alt="Black-and-white portrait of Irom Rakesh Singh in a suit and glasses, under dramatic lighting" width="768" height="1024" loading="lazy" decoding="async">
         <div class="founder-copy reveal"><span class="eyebrow">Founder &amp; leadership</span><h2>${company.founder}</h2><p class="role">Founder &amp; Visionary Leader — KANGLEI PVT. LTD.</p>
           <h3>The vision behind Kanglei</h3><p>Irom Rakesh Singh is the founder and visionary leader behind KANGLEI PVT. LTD., driven by a passion for technology, innovation and building a digitally empowered future. With a forward-thinking mindset and a strong interest in artificial intelligence and digital development, he has pursued the vision of transforming ambitious ideas into meaningful technological initiatives.</p>
           <h3>Leadership &amp; innovation</h3><p>His ambitions include advancing artificial intelligence and language technologies, developing innovative digital platforms, creating meaningful opportunities, promoting inclusive digital experiences and building with a long-term vision.</p>
